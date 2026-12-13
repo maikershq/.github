@@ -7,10 +7,8 @@
 
 <br>
 
-**Here be builders.**
-
-Fun apps on Solana, from a small team.<br>
-The 1,984 Maikers collectibles are one piece of it.
+1,984 Maikers collectibles across Eight Houses on Solana.<br>
+Hold for access. Build in public.
 
 [Open app](https://app.maikers.com) · [Docs](https://docs.maikers.com) · [X](https://x.com/TheMaikers) · [Discord](https://discord.gg/maikers)
 
